@@ -10,10 +10,15 @@
 
 <div align="left">
     <a>
-        <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Geo-Jagaimo&theme=nord_dark" height="195" alt="Geo-Jagaimo's GitHub stats">
+        <img src="https://github-stats-extended.vercel.app/api?username=Geo-Jagaimo&theme=nord_dark" height="195" alt="Geo-Jagaimo's GitHub stats">
     </a>
     <a>
         <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Geo-Jagaimo&theme=nord_dark&utcOffset=9" height="195" alt="Geo-Jagaimo's Productive time">
+    </a>
+</div>
+<!--
+    <a>
+        <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=Geo-Jagaimo&theme=nord_dark" height="195" alt="Geo-Jagaimo's GitHub stats">
     </a>
     <a>
         <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Geo-Jagaimo&theme=nord_dark&exclude=QML,HTML" height="195" alt="Top languages in repository">
@@ -21,7 +26,8 @@
     <a>
         <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Geo-Jagaimo&theme=nord_dark&exclude=QML,HTML" height="195" alt="Top languages in commits">
     </a>
-</div>
+    [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=anuraghazra)](https://github.com/stats-organization/github-stats-extended)
+--!>
 
 ---
 
