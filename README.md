@@ -13,7 +13,7 @@
         <img src="https://github-stats-extended.vercel.app/api?username=Geo-Jagaimo&theme=transparent" height="195" alt="Geo-Jagaimo's GitHub stats">
     </a>
     <a>
-        <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Geo-Jagaimo&theme=transparent&utcOffset=9" height="195" alt="Geo-Jagaimo's Productive time">
+        <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Geo-Jagaimo&utcOffset=9&theme=github_dark&bg_color=00000000&border_color=e4e2e2&title_color=006AFF&text_color=417E87&icon_color=0579C3&chart_color=006AFF" height="195" alt="Geo-Jagaimo's Productive time">
     </a>
 </div>
 <!--
