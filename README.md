@@ -10,7 +10,7 @@
 
 <div align="left">
     <a>
-        <img src="https://github-stats-extended.vercel.app/api?username=Geo-Jagaimo&theme=nord_dark" height="195" alt="Geo-Jagaimo's GitHub stats">
+        <img src="https://github-stats-extended.vercel.app/api?username=Geo-Jagaimo&theme=transparent" height="195" alt="Geo-Jagaimo's GitHub stats">
     </a>
     <a>
         <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Geo-Jagaimo&theme=nord_dark&utcOffset=9" height="195" alt="Geo-Jagaimo's Productive time">
